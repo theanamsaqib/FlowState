@@ -103,28 +103,20 @@ FlowState/
 ## Screenshots
 
 ### Landing Page
+<img width="811" height="646" alt="landing" src="https://github.com/user-attachments/assets/d975529f-f325-4bae-a09f-d968fd428f82" />
 
-```md
-![Landing Page](screenshots/landing.png)
-```
 
 ### Real-Time Tracking Dashboard
+<img width="1713" height="916" alt="dashboard" src="https://github.com/user-attachments/assets/e629b535-18d0-4f0b-ab54-183bd7387a1b" />
 
-```md
-![Dashboard](screenshots/dashboard.png)
-```
 
 ### Focus Analytics
+<img width="1326" height="651" alt="analytics" src="https://github.com/user-attachments/assets/d2fe5df4-c3fe-4486-b4ff-116fbb814e56" />
 
-```md
-![Analytics](screenshots/analytics.png)
-```
 
 ### Session Summary
+<img width="1004" height="652" alt="session-summary" src="https://github.com/user-attachments/assets/cb248ccd-9fe5-49b4-bc8a-602e23eaeeac" />
 
-```md
-![Session Summary](screenshots/session-summary.png)
-```
 
 ---
 
