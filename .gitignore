@@ -1,0 +1,18 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/model.pkl
+*.pyc
+
+# Node
+frontend/node_modules/
+
+# Data (optional - remove if you want to include datasets)
+backend/app/flowstate-raw-*.csv
+backend/app/combined_dataset.csv
+backend/app/ml_ready_dataset.csv
+
+# Misc
+.env
+.DS_Store
